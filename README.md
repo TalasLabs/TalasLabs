@@ -23,7 +23,7 @@
 | App | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **Kmpkt** | Fast, offline-first video compressor designed for clean quality and effortless sharing. | Android · Kotlin · Compose · Media3 | ![Coming Soon](https://img.shields.io/badge/Google_Play-Coming_Soon-F59E0B?style=flat-square&logo=googleplay&logoColor=white) |
-| **GuitarTuner** | Minimalist, accurate guitar tuner with a distraction-free interface. | Android · Kotlin · Compose | ![In Development](https://img.shields.io/badge/Status-In_Development-38BDF8?style=flat-square) |
+| **PureTuner** | Minimalist, accurate guitar tuner with a distraction-free interface. | Android · Kotlin · Compose | ![In Development](https://img.shields.io/badge/Status-In_Development-38BDF8?style=flat-square) |
 
 ---
 
